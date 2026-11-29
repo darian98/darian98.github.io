@@ -11,9 +11,19 @@ Schalter, die Apps beim Start lesen — ohne App-Update. Geschrieben vom RevCock
 | `spendra-android.json` | Spendra (Android) | `paywallOffer` | `standard` · `lifetimeFocus` |
 | `spendra.json` | Budget & Bill Planner: Spendra (iOS, ab 1.3.0) | `paywallOffer` | `standard` · `lifetimeFocus` |
 | `tyempo.json` | Tyempo (iOS, ab 1.3.0) | `paywallOffer`, `paywallProducts` | `standard` · `yearlyFocus`; Produkt-Tausch `{"tyempo_premium_1m": "tyempo_premium_1m_199"}` |
+| `velona.json` | Velona (iOS, ab 1.4.0) | `paywallVariant`, `paywallCampaign` (`eventChallenge` reserviert) | `b4` · `b3`; Aktion `auto` (Kalender, Jahresabo) · `autoLifetime` · `off` · Objekt `{id, theme, start, end, offer}` |
 
 ## `paywallProducts` — Preisstufen tauschen
 
 Optional, ab Apps mit Preistausch (Tyempo 1.3.0): `{ "<Standard-Produkt-ID>": "<Ersatz-Produkt-ID>" }`.
 Die App zeigt im Tarif statt des Standard-Produkts das Ersatzprodukt — Aufbau und Texte der Paywall
 bleiben gleich. Kann sie es nicht laden, nimmt sie das Standard-Produkt. Fehlt der Schlüssel, wird nichts getauscht.
+
+## `paywallCampaign` — Aktion (Velona ab 1.4.0)
+
+`"auto"` (oder Schlüssel fehlt): eingebauter Kalender (Weihnachten 18.–26.12., Neujahr 27.12.–7.1.), beworben das
+Jahresabo `velona_yearly_promo`, ersatzweise Lebenslang. `"autoLifetime"`: Kalender mit Lebenslang. `"off"` oder `null`:
+keine Aktion. Eigene Aktion: `{"id": "bf-2027", "theme": "blackFriday", "start": "2027-11-26T00:00:00Z",
+"end": "2027-11-30T00:00:00Z", "offer": "lifetime"}` (Themes `blackFriday` · `christmas` · `newYear` · `summer` ·
+`birthday` · `default`). Die App zeigt eine Aktion nur, wenn StoreKit den gesenkten Preis belegt (≥ 10 % unter dem
+zuletzt gesehenen Normalpreis); Prozent und Preise kommen nie aus dieser Datei.
