@@ -12,6 +12,8 @@ Schalter, die Apps beim Start lesen — ohne App-Update. Geschrieben vom RevCock
 | `spendra.json` | Budget & Bill Planner: Spendra (iOS, ab 1.3.0) | `paywallOffer` | `standard` · `lifetimeFocus` |
 | `tyempo.json` | Tyempo (iOS, ab 1.3.0) | `paywallOffer`, `paywallProducts` | `standard` · `yearlyFocus`; Produkt-Tausch `{"tyempo_premium_1m": "tyempo_premium_1m_199"}` |
 | `velona.json` | Velona (iOS, ab 1.4.0) | `paywallVariant`, `paywallCampaign` (`eventChallenge` reserviert) | `b4` · `b3`; Aktion `auto` (Kalender, Jahresabo) · `autoLifetime` · `off` · Objekt `{id, theme, start, end, offer}` |
+| `dailyquotes.json` | Motivation: Daily Stoic Quotes (iOS, ab 1.3) | `ads` | Werbung für Gratis-Nutzer; fehlt die Datei/der Schlüssel → keine Werbung. `enabled:false` = Not-Aus. `guard` kann nur verschärfen |
+| `dailyquotes-android.json` | DailyQuotes (Android) | `ads` | wie iOS, zusätzlich Interstitial nach Teilen an; `testModeVersionCodes` erzwingt Test-Anzeigen für interne Builds |
 
 ## `paywallProducts` — Preisstufen tauschen
 
