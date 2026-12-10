@@ -1,0 +1,30 @@
+{
+  "paywallOffer": "yearlyFocus",
+  "ads": {
+    "enabled": true,
+    "graceDays": 0,
+    "infoSheet": true,
+    "banner": {
+      "history": true,
+      "detail": true
+    },
+    "interstitial": {
+      "enabled": true,
+      "minMinutesBetween": 5,
+      "maxPerDay": 3,
+      "minActionsBetween": 3
+    },
+    "rewarded": {
+      "enabled": false
+    },
+    "guard": {
+      "clickCooldownMin": 30,
+      "burstClicks": 2,
+      "burstWindowMin": 60,
+      "dailyClicks": 3,
+      "weeklyClicks": 5,
+      "nativeAdsPerDay": 15
+    },
+    "testModeVersionCodes": []
+  }
+}

@@ -15,6 +15,7 @@ Schalter, die Apps beim Start lesen — ohne App-Update. Geschrieben vom RevCock
 | `dailyquotes.json` | Motivation: Daily Stoic Quotes (iOS, ab 1.3) | `ads` | Werbung für Gratis-Nutzer; fehlt die Datei/der Schlüssel → keine Werbung. `enabled:false` = Not-Aus. `guard` kann nur verschärfen |
 | `dailyquotes-android.json` | DailyQuotes (Android) | `ads` | wie iOS, zusätzlich Interstitial nach Teilen an; `testModeVersionCodes` erzwingt Test-Anzeigen für interne Builds |
 | `shiftdock-android.json` | ShiftDock (Android, com.darianhanci.shiftplanner, ab 1.4 / versionCode 3) | `ads` | Werbung für Gratis-Nutzer: Kalender-Banner + Interstitial nach Plan-Handlung, Schonfrist 0, Klickschutz 30/60; fehlt Datei/Schlüssel → keine Werbung, `enabled:false` = Not-Aus; `testModeVersionCodes` nur während des internen Tests |
+| `runarc-android.json` | RunArc (Android, ab 1.12.0 / versionCode 3) | `paywallOffer`, `ads` | Paywall-Variante wie iOS (`yearlyFocus`); Werbung für Gratis-Nutzer mit Interstitial nach gespeichertem Lauf an, Schonfrist 0, Klickschutz 30/60; fehlt Datei/Schlüssel → keine Werbung, `enabled:false` = Not-Aus; `testModeVersionCodes` nur während des internen Tests |
 
 ## `paywallProducts` — Preisstufen tauschen
 
