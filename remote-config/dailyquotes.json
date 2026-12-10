@@ -1,12 +1,29 @@
 {
   "ads": {
     "enabled": true,
-    "graceDays": 3,
+    "graceDays": 0,
     "infoSheet": true,
     "feedEvery": 12,
-    "banner": { "feed": true, "list": true },
-    "interstitial": { "enabled": false, "minMinutesBetween": 5, "maxPerDay": 3, "minActionsBetween": 3 },
-    "rewarded": { "enabled": false },
-    "guard": { "clickCooldownMin": 3, "burstClicks": 2, "burstWindowMin": 10, "dailyClicks": 3, "weeklyClicks": 5, "feedAdsPerDay": 15 }
+    "banner": {
+      "feed": true,
+      "list": true
+    },
+    "interstitial": {
+      "enabled": false,
+      "minMinutesBetween": 5,
+      "maxPerDay": 3,
+      "minActionsBetween": 3
+    },
+    "rewarded": {
+      "enabled": false
+    },
+    "guard": {
+      "clickCooldownMin": 30,
+      "burstClicks": 2,
+      "burstWindowMin": 60,
+      "dailyClicks": 3,
+      "weeklyClicks": 5,
+      "feedAdsPerDay": 15
+    }
   }
 }
