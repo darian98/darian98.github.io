@@ -7,7 +7,7 @@
       "calendar": true
     },
     "interstitial": {
-      "enabled": true,
+      "enabled": false,
       "minMinutesBetween": 5,
       "maxPerDay": 3,
       "minActionsBetween": 3
